@@ -102,3 +102,15 @@ p {
     width: 32rem;
     text-align: left;
 }
+
+.menu-list img {
+    border-top-left-radius: .5rem;
+    border-top-right-radius: .5rem;
+    object-fit: cover;
+    width: 100%;
+}
+
+.menu-list h3,
+.menu-list p {
+    padding: 1rem 1.25rem 0;
+}
