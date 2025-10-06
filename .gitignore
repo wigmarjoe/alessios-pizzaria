@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# Node (if you add later)
+node_modules/
+dist/
+.env
+
+# IDEs
+.vscode/
+.idea/
+
+# build artifacts
+*.log
